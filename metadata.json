@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix TransAmate — Navigasi Transportasi Publik",
+  "description": "Aplikasi web navigasi transportasi publik terpadu (KRL, MRT, TransJakarta, dan Jalan Kaki) dengan pelacakan armada realtime, rincian transit langkah-demi-langkah, manajemen rute, dan Asisten AI TransAmate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
